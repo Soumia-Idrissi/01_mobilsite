@@ -1,0 +1,64 @@
+
+/*************** Reset *********************/
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+img {
+width: 100%;
+height: auto;
+display: block;
+}
+
+nav ul li{
+    text-align: center;
+    background-color: rgb(252, 247, 247);
+}
+
+
+main{
+    background-color: rgb(240, 210, 248);
+    background-size: 100%;
+    text-align: center;
+}
+
+
+h1, h2{
+    text-align: center;
+    color: rgb(139, 47, 110);
+    padding: 1em;
+    font-family: "Story Script", sans-serif;
+}
+
+p{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    padding: 1.5rem;
+}
+
+footer{
+    padding: 1.5rem;
+    background-color: black;
+}
+
+img{
+   padding: 1rem;
+}
+
+dl{
+    margin: 0 auto;
+    width: 500px;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+dt{
+    background-color: rgb(231, 242, 238);
+}
+
+dd{
+  background-color: rgb(148, 81, 137);  
+}
